@@ -1,5 +1,5 @@
 ## Queue
-A **queue** is a typical First In First Out Data Structure (FIFO) data structure. The Queue uses the following operations to add and remove elements:
+A **Queue** is a typical First In First Out Data Structure (FIFO) data structure. The Queue uses the following operations to add and remove elements:
 * Enqueue -  insert operation which always adds the new element at the end of the queue
 * Dequeue -  delete operation which always removes the first element from the queue
 
@@ -22,6 +22,27 @@ The goal of using the circular queue is to reuse the wasted storage to overcome 
   Circular Queue Implementation
   ```C#
   ```
+
+### Queue and Breadth-First Search
+We use Breadth-First Search (BFS) for the following two main scenarios:
+* To traverse through a queue
+* To find the shortest path from the root node to the target node
+    * The first path found is always the shortest path
+
+---
+
+## Stack
+A **Stack** is a typical List In First Out Data Structure (LIFO) data structure. The stack uses the following operations to add and remove elements:
+* Push - insert operation which always adds the new element at the end of the stack
+* Pop - delete operation which always removes the last element from the stack
+
+### Stack Implementation
+  Stack Implementation
+  ```C#
+  ```
+
+### Stack and Depth-First Search
+
 
 ## Credits
 [Leetcode - Stack and Queue](https://leetcode.com/explore/learn/card/queue-stack/228/first-in-first-out-data-structure/)
