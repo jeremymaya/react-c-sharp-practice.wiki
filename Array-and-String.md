@@ -35,5 +35,5 @@ Be aware of the time complexity of built-in and concatenation operations:
 
 ---
 
-### Credit
+## Credit
 [Leetcode - Array and String](https://leetcode.com/explore/learn/card/array-and-string/201/introduction-to-array/)
