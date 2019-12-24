@@ -43,6 +43,7 @@ A **Stack** is a typical List In First Out Data Structure (LIFO) data structure.
 
 ### Stack and Depth-First Search
 
+---
 
 ## Credits
 [Leetcode - Stack and Queue](https://leetcode.com/explore/learn/card/queue-stack/228/first-in-first-out-data-structure/)
